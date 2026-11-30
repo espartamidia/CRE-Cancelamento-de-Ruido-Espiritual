@@ -82,6 +82,25 @@
         }
 
         html { scroll-behavior:smooth; }
+        .shiny-cta svg { width:1.25rem; height:1.25rem; flex-shrink:0; }
+        #oferta ul svg { width:1.1rem; height:1.1rem; flex-shrink:0; }
+        #oferta .items-baseline { flex-wrap:wrap; }
+        #offer-cta-btn { text-align:center; }
+        @media (max-width:640px) {
+            .hero-badge { max-width:100%; white-space:normal; text-align:left; line-height:1.35; }
+            .hero-badge svg { display:none; }
+            .hero-title { font-size:2.75rem; }
+            .hero-sub { font-size:1.0625rem; line-height:1.6; }
+            .shiny-cta { padding:.9rem 1.75rem; }
+            .nav-bar { padding:.6rem .7rem .6rem 1rem; gap:.75rem; }
+            .nav-bar .rotate-45 { width:1rem; height:1rem; }
+            .hero-strip { margin-top:4rem; }
+            .tech-row { flex-direction:column; gap:.25rem; }
+            .hero-section { min-height:auto; padding-top:7rem; padding-bottom:3rem; }
+            .nav-brand { font-size:.9rem; white-space:nowrap; }
+            #nav-cta-btn { padding:.5rem 1rem; }
+            #nav-cta-btn span.relative { font-size:10px; white-space:nowrap; }
+        }
         #oferta { scroll-margin-top:6rem; }
         .mt-8 { margin-top:2rem; }
         .grid-3 { display:grid; grid-template-columns:1fr; gap:1rem; }
@@ -153,10 +172,10 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
         
         <!-- Navbar -->
         <header class="fixed top-0 left-0 w-full z-50 pt-6 px-4">
-            <nav class="max-w-5xl mx-auto flex items-center justify-between bg-black/60 backdrop-blur-xl border border-white/10 rounded-full px-6 py-3 shadow-2xl">
+            <nav class="nav-bar max-w-5xl mx-auto flex items-center justify-between bg-black/60 backdrop-blur-xl border border-white/10 rounded-full px-6 py-3 shadow-2xl">
                 <div class="flex items-center gap-2">
                     <div class="w-5 h-5 bg-[#ef233c] rounded-sm rotate-45"></div>
-                    <span class="text-lg font-bold font-manrope tracking-tight">Vivendo no Espírito</span>
+                    <span class="nav-brand text-lg font-bold font-manrope tracking-tight">Vivendo no Espírito</span>
                 </div>
 
                 <div class="hidden md:flex items-center gap-8">
@@ -181,9 +200,9 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
 
         <main class="relative z-10">
             <!-- Hero -->
-            <section class="min-h-screen flex flex-col items-center justify-center pt-32 pb-20 px-6">
+            <section class="hero-section min-h-screen flex flex-col items-center justify-center pt-32 pb-20 px-6">
                 <div class="text-center max-w-5xl mx-auto">
-                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 backdrop-blur-md mb-8 animate-fade-up" style="animation-delay: 0.1s;">
+                    <div class="hero-badge inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 backdrop-blur-md mb-8 animate-fade-up" style="animation-delay: 0.1s;">
                         <span class="relative flex h-2 w-2">
                             <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
                             <span class="relative inline-flex rounded-full h-2 w-2 bg-[#ef233c]"></span>
@@ -194,7 +213,7 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                         <svg aria-hidden="true" class="w-3 h-3 text-red-400"><use href="#i-arrow-right"/></svg>
                     </div>
 
-                    <h1 class="text-5xl md:text-8xl font-semibold tracking-tighter font-manrope leading-[1.1] mb-8 animate-fade-up" style="animation-delay: 0.2s;">
+                    <h1 class="hero-title text-5xl md:text-8xl font-semibold tracking-tighter font-manrope leading-[1.1] mb-8 animate-fade-up" style="animation-delay: 0.2s;">
                         <span class="block text-transparent bg-clip-text bg-gradient-to-b from-white via-white to-white/40">Pare de gritar</span>
                         <span class="block text-transparent bg-clip-text bg-gradient-to-b from-white via-white to-white/40">
                             com o <span class="text-[#ef233c] inline-block relative">
@@ -206,7 +225,7 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                         </span>
                     </h1>
 
-                    <p class="text-xl md:text-2xl text-zinc-400 max-w-2xl mx-auto mb-12 leading-relaxed animate-fade-up" style="animation-delay: 0.3s;">
+                    <p class="hero-sub text-xl md:text-2xl text-zinc-400 max-w-2xl mx-auto mb-12 leading-relaxed animate-fade-up" style="animation-delay: 0.3s;">
                         Um método de 6 módulos e 30 dias para quem ora com a cabeça nos boletos e fecha a Bíblia sem lembrar de nada. São 5 técnicas bíblicas para tirar o ruído da oração, em cerca de 10 minutos por dia.
                     </p>
 
@@ -225,7 +244,7 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                 </div>
 
                 <!-- Pillars strip -->
-                <div class="w-full mt-32 border-y border-white/5 bg-white/[0.02] backdrop-blur-sm py-10 opacity-60 hover:opacity-100 transition-opacity">
+                <div class="hero-strip w-full mt-32 border-y border-white/5 bg-white/[0.02] backdrop-blur-sm py-10 opacity-60 hover:opacity-100 transition-opacity">
                     <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-8 md:gap-16">
                         <p class="text-sm font-bold tracking-widest text-zinc-500 uppercase shrink-0">Fundamentado em:</p>
                         <div class="flex flex-wrap justify-center gap-8 md:gap-16 items-center w-full">
