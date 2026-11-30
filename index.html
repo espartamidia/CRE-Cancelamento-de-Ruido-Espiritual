@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vivendo no Espírito | Protocolo C.R.E.</title>
+    <title>Vivendo no Espírito | Protocolo C.R.E. para orar sem ruído</title>
+    <meta name="description" content="Um método cristão de 6 módulos e 30 dias para tirar o ruído da oração. 5 técnicas bíblicas, cerca de 10 minutos por dia. Teste de Paz de 7 dias.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Manrope:wght@600;700&display=swap" rel="stylesheet">
@@ -80,6 +81,21 @@
             color: transparent;
         }
 
+        .mt-8 { margin-top:2rem; }
+        .grid-3 { display:grid; grid-template-columns:1fr; gap:1rem; }
+        @media (min-width:768px){ .grid-3 { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+        .tech-row { display:flex; justify-content:space-between; gap:1rem; padding:1rem 0; border-bottom:1px solid rgba(255,255,255,.08); }
+        .tech-row:last-child { border-bottom:0; }
+        .faq details { border:1px solid rgba(255,255,255,.1); border-radius:.75rem; background:rgba(9,9,11,.4); padding:1.25rem 1.5rem; }
+        .faq details + details { margin-top:.75rem; }
+        .faq summary { cursor:pointer; font-family:'Manrope',sans-serif; font-weight:600; color:#fff; list-style:none; display:flex; justify-content:space-between; gap:1rem; }
+        .faq summary::-webkit-details-marker { display:none; }
+        .faq summary::after { content:'+'; color:#ef233c; font-weight:700; }
+        .faq details[open] summary::after { content:'\2212'; }
+        .faq details p { margin-top:.75rem; color:#a1a1aa; line-height:1.625; }
+        .mod-num { font-family:ui-monospace,monospace; font-size:.75rem; color:#ef233c; letter-spacing:.1em; }
+        .disclaimer { max-width:48rem; margin:0 auto 2rem; padding:0 1.5rem; color:#71717a; font-size:.75rem; line-height:1.6; text-align:center; }
+
         @media (prefers-reduced-motion: reduce) {
             *{ animation-duration: .001ms !important; }
         }
@@ -143,7 +159,7 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
 
                 <div class="hidden md:flex items-center gap-8">
                     <a href="#protocolo" class="text-sm font-medium text-zinc-400 hover:text-white transition-colors">Protocolo</a>
-                    <a href="#modulos" class="text-sm font-medium text-zinc-400 hover:text-white transition-colors">Módulos</a>
+                    <a href="#conteudo" class="text-sm font-medium text-zinc-400 hover:text-white transition-colors">Módulos</a>
                     <a href="#depoimentos" class="text-sm font-medium text-zinc-400 hover:text-white transition-colors">Depoimentos</a>
                     <a href="#oferta" class="text-sm font-medium text-zinc-400 hover:text-white transition-colors">Oferta</a>
                 </div>
@@ -171,7 +187,7 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                             <span class="relative inline-flex rounded-full h-2 w-2 bg-[#ef233c]"></span>
                         </span>
                         <span class="text-xs font-medium text-red-100/90 tracking-wide font-manrope">
-                            Um manifesto silencioso
+                            Para quem serve na igreja e sente a oração travada
                         </span>
                         <svg aria-hidden="true" class="w-3 h-3 text-red-400"><use href="#i-arrow-right"/></svg>
                     </div>
@@ -189,7 +205,7 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                     </h1>
 
                     <p class="text-xl md:text-2xl text-zinc-400 max-w-2xl mx-auto mb-12 leading-relaxed animate-fade-up" style="animation-delay: 0.3s;">
-                        Existe um silêncio por trás do ruído da sua mente. E é nele que Deus já está te esperando.
+                        Um método de 6 módulos e 30 dias para quem ora com a cabeça nos boletos e fecha a Bíblia sem lembrar de nada. São 5 técnicas bíblicas para tirar o ruído da oração, em cerca de 10 minutos por dia.
                     </p>
 
                     <div class="flex flex-col md:flex-row items-center justify-center gap-6 animate-fade-up" style="animation-delay: 0.4s;">
@@ -212,7 +228,7 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                         <p class="text-sm font-bold tracking-widest text-zinc-500 uppercase shrink-0">Fundamentado em:</p>
                         <div class="flex flex-wrap justify-center gap-8 md:gap-16 items-center w-full">
                             <div class="flex items-center gap-2 font-manrope font-semibold text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c] w-5 h-5"><use href="#i-book-open"/></svg>Escrituras</div>
-                            <div class="flex items-center gap-2 font-manrope font-semibold text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c] w-5 h-5"><use href="#i-brain"/></svg>Neurofisiologia</div>
+                            <div class="flex items-center gap-2 font-manrope font-semibold text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c] w-5 h-5"><use href="#i-ear"/></svg>1 Reis 19 e Salmo 46</div>
                             <div class="flex items-center gap-2 font-manrope font-semibold text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c] w-5 h-5"><use href="#i-feather"/></svg>Disciplina silenciosa</div>
                             <div class="flex items-center gap-2 font-manrope font-semibold text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c] w-5 h-5"><use href="#i-calendar-check"/></svg>Prática de 30 dias</div>
                            
@@ -246,10 +262,10 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                     <div class="p-8 border border-[#ef233c]/40 bg-zinc-900/40 rounded-xl shadow-[0_0_30px_rgba(239,35,60,0.08)]">
                         <p class="text-xs font-bold uppercase tracking-widest text-[#ef233c] mb-4">O novo caminho: Protocolo C.R.E.</p>
                         <ul class="space-y-3 text-zinc-300 text-sm">
-                            <li class="flex gap-3"><svg aria-hidden="true" class="text-[#ef233c] w-4 h-4 mt-0.5"><use href="#i-check"/></svg>Subtração de ruído, não adição de obrigação</li>
-                            <li class="flex gap-3"><svg aria-hidden="true" class="text-[#ef233c] w-4 h-4 mt-0.5"><use href="#i-check"/></svg>Oração como repouso, não como exame</li>
-                            <li class="flex gap-3"><svg aria-hidden="true" class="text-[#ef233c] w-4 h-4 mt-0.5"><use href="#i-check"/></svg>Liberdade da culpa silenciosa do perfeccionismo</li>
-                            <li class="flex gap-3"><svg aria-hidden="true" class="text-[#ef233c] w-4 h-4 mt-0.5"><use href="#i-check"/></svg>Presença real, sentida no corpo e na mente</li>
+                            <li class="flex gap-3"><svg aria-hidden="true" class="text-[#ef233c] w-4 h-4 mt-0.5"><use href="#i-check"/></svg>Você tira coisas da rotina em vez de somar obrigações</li>
+                            <li class="flex gap-3"><svg aria-hidden="true" class="text-[#ef233c] w-4 h-4 mt-0.5"><use href="#i-check"/></svg>A oração vira um momento de descanso com Deus</li>
+                            <li class="flex gap-3"><svg aria-hidden="true" class="text-[#ef233c] w-4 h-4 mt-0.5"><use href="#i-check"/></svg>Você ora com as palavras que tem, sem ensaio e sem medo de errar</li>
+                            <li class="flex gap-3"><svg aria-hidden="true" class="text-[#ef233c] w-4 h-4 mt-0.5"><use href="#i-check"/></svg>Você volta a perceber Deus no meio do dia: no trânsito, no trabalho, em casa</li>
                         </ul>
                     </div>
                 </div>
@@ -264,7 +280,7 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                             <span class="text-[#ef233c]">de Ruído Espiritual</span>
                         </h2>
                         <p class="text-lg text-zinc-400 font-light">
-                            Um protocolo de 6 módulos que desarma o tribunal interno e devolve a você a quietude onde a voz de Deus se torna audível.
+                            Um protocolo de 6 módulos que desarma o tribunal interno e devolve a você a quietude onde fica mais fácil discernir a voz de Deus.
                         </p>
                     </div>
 
@@ -276,7 +292,7 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                                     <svg aria-hidden="true" class="w-6 h-6"><use href="#i-wind"/></svg>
                                 </div>
                                 <h3 class="text-3xl font-semibold text-white font-manrope mb-4 tracking-tight">Mente em repouso</h3>
-                                <p class="text-zinc-400 text-lg leading-relaxed">O ruído da divagação se dissolve. Deus nunca saiu da sala, foram camadas de performance, culpa e checklist que abafaram a voz d'Ele. A solução não é gritar mais alto. É cancelar o ruído.</p>
+                                <p class="text-zinc-400 text-lg leading-relaxed">Deus nunca saiu da sala. Camadas de performance, culpa e checklist foram abafando a voz d'Ele, e cada técnica do protocolo tira uma dessas camadas.</p>
                                 <div class="mt-auto flex items-center justify-between opacity-0 group-hover:opacity-100 transition-opacity transform translate-y-2 group-hover:translate-y-0">
                                     <span class="text-xs font-mono text-[#ef233c]">CAMADA 01</span>
                                     <svg aria-hidden="true" class="w-4 h-4 text-[#ef233c]"><use href="#i-arrow-right"/></svg>
@@ -303,8 +319,8 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                                 <div class="mb-4 inline-flex p-3 rounded-lg bg-white/5 border border-white/10 text-red-400 w-fit">
                                     <svg aria-hidden="true" class="w-6 h-6"><use href="#i-ear"/></svg>
                                 </div>
-                                <h3 class="text-xl font-semibold text-white font-manrope mb-2">Voz audível</h3>
-                                <p class="text-sm text-zinc-400">Discernimento no cotidiano, sem esforço.</p>
+                                <h3 class="text-xl font-semibold text-white font-manrope mb-2">Discernimento</h3>
+                                <p class="text-sm text-zinc-400">Critérios bíblicos para reconhecer a voz de Deus no dia a dia.</p>
                             </div>
                         </div>
 
@@ -315,10 +331,80 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                                     <svg aria-hidden="true" class="w-6 h-6"><use href="#i-heart-handshake"/></svg>
                                 </div>
                                 <h3 class="text-xl font-semibold text-white font-manrope mb-2">Oração leve</h3>
-                                <p class="text-sm text-zinc-400">Sem performance. Sem culpa.</p>
+                                <p class="text-sm text-zinc-400">Uma oração que descansa você, com as palavras que você tem.</p>
                             </div>
                         </div>
                     </div>
+                </div>
+            </section>
+
+            <!-- Mecanismo -->
+            <section id="mecanismo" class="py-32 px-6 border-t border-white/5">
+                <div class="max-w-3xl mx-auto">
+                    <p class="text-xs font-bold uppercase tracking-widest text-[#ef233c] mb-6 text-center">Como o protocolo funciona</p>
+                    <h2 class="text-3xl md:text-5xl font-semibold text-white tracking-tight font-manrope mb-8 leading-snug text-center">Aumentar o volume só aumenta o chiado.</h2>
+                    <div class="space-y-4 text-lg text-zinc-400 font-light leading-relaxed">
+                        <p>Quase toda orientação que um cristão cansado recebe pede mais: ore mais, leia mais capítulos, jejue com mais rigor. É como tentar sintonizar um rádio cheio de chiado aumentando o volume. O chiado sobe junto.</p>
+                        <p>Um fone com cancelamento de ruído resolve isso de outro jeito. Ele emite uma onda oposta ao barulho e as duas se anulam. O que sobra é o som que você queria ouvir.</p>
+                        <p>O Protocolo C.R.E. aplica essa lógica à vida com Deus. Cada técnica tira uma camada de ruído: ansiedade, culpa, checklist, excesso de tela. O Espírito Santo já habita em quem é cristão (1 Coríntios 6:19), então o seu trabalho é limpar a estática.</p>
+                    </div>
+                    <div class="mt-16 p-8 border border-[#ef233c]/40 bg-zinc-900/40 rounded-xl shadow-[0_0_30px_rgba(239,35,60,0.08)]">
+                        <p class="text-xs font-bold uppercase tracking-widest text-[#ef233c] mb-4">A Bíblia já descrevia isso · 1 Reis 19</p>
+                        <p class="text-zinc-300 leading-relaxed">Elias está esgotado no monte. Passa um vento que quebra as rochas, depois um terremoto, depois fogo, e Deus não estava em nenhum deles. Depois veio um cicio tranquilo e suave. Foi ali que Elias ouviu.</p>
+                    </div>
+                    <div class="mt-16">
+                        <p class="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-4">As 5 técnicas do protocolo</p>
+                        <div class="p-8 border border-white/10 bg-black rounded-xl">
+                            <div class="tech-row"><span class="text-white font-manrope font-semibold">Recentramento por Ressonância</span><span class="text-sm text-zinc-400 text-left">quando Deus parece distante</span></div>
+                            <div class="tech-row"><span class="text-white font-manrope font-semibold">Audição Espiritual Ativa</span><span class="text-sm text-zinc-400 text-left">quando você não sabe se é Deus ou a sua cabeça</span></div>
+                            <div class="tech-row"><span class="text-white font-manrope font-semibold">Oração de Respiração</span><span class="text-sm text-zinc-400 text-left">quando a mente foge e a oração cansa</span></div>
+                            <div class="tech-row"><span class="text-white font-manrope font-semibold">Desmame de Performance</span><span class="text-sm text-zinc-400 text-left">quando a culpa virou o seu combustível</span></div>
+                            <div class="tech-row"><span class="text-white font-manrope font-semibold">Dieta da Graça</span><span class="text-sm text-zinc-400 text-left">quando você trava na hora de abrir a Bíblia</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Os 6 modulos -->
+            <section id="conteudo" class="py-32 px-6">
+                <div class="max-w-5xl mx-auto">
+                    <div class="mb-16 text-center max-w-3xl mx-auto">
+                        <p class="text-xs font-bold uppercase tracking-widest text-[#ef233c] mb-6">O que você vai receber</p>
+                        <h2 class="text-4xl md:text-5xl font-semibold text-white tracking-tight font-manrope">6 módulos, um ruído de cada vez</h2>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-8 border border-white/10 bg-black rounded-xl"><p class="mod-num mb-2">MÓDULO 01</p><h3 class="text-xl font-semibold text-white font-manrope mb-2">Fundamentos do crescimento espiritual</h3><p class="text-sm text-zinc-400 leading-relaxed">Para quem sente que Deus está em silêncio. Você aprende o Recentramento por Ressonância e para de se culpar pelo que é ruído.</p></div>
+                        <div class="p-8 border border-white/10 bg-black rounded-xl"><p class="mod-num mb-2">MÓDULO 02</p><h3 class="text-xl font-semibold text-white font-manrope mb-2">Conhecendo Jesus de forma pessoal</h3><p class="text-sm text-zinc-400 leading-relaxed">Para quem tem medo de estar inventando a voz de Deus. A Audição Espiritual Ativa ensina a diferenciar ruído mental de direção espiritual.</p></div>
+                        <div class="p-8 border border-[#ef233c]/40 bg-zinc-900/40 rounded-xl"><p class="mod-num mb-2">MÓDULO 03 · O CORAÇÃO DO CURSO</p><h3 class="text-xl font-semibold text-white font-manrope mb-2">A oração que move o céu</h3><p class="text-sm text-zinc-400 leading-relaxed">A Oração de Respiração: uma estrutura simples que funciona mesmo com a mente cansada, para orar por descanso e deixar a obrigação de lado.</p></div>
+                        <div class="p-8 border border-white/10 bg-black rounded-xl"><p class="mod-num mb-2">MÓDULO 04</p><h3 class="text-xl font-semibold text-white font-manrope mb-2">Colocando a fé em prática</h3><p class="text-sm text-zinc-400 leading-relaxed">O Desmame de Performance desmonta o tribunal interno, para você agir a partir da aceitação de Deus em vez de tentar conquistá-la.</p></div>
+                        <div class="p-8 border border-white/10 bg-black rounded-xl"><p class="mod-num mb-2">MÓDULO 05</p><h3 class="text-xl font-semibold text-white font-manrope mb-2">Vida no Espírito</h3><p class="text-sm text-zinc-400 leading-relaxed">O filtro de ruído ligado durante o dia comum: trabalho, trânsito e família, além do quarto de oração.</p></div>
+                        <div class="p-8 border border-white/10 bg-black rounded-xl"><p class="mod-num mb-2">MÓDULO 06</p><h3 class="text-xl font-semibold text-white font-manrope mb-2">Plano de 30 dias</h3><p class="text-sm text-zinc-400 leading-relaxed">A Dieta da Graça para a leitura bíblica: um versículo por manhã, sem meta de capítulos. Você termina sabendo o que fazer amanhã cedo.</p></div>
+                    </div>
+                    <div class="mt-8 p-8 border border-white/10 bg-zinc-950/40 rounded-xl">
+                        <p class="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-4">Você também recebe</p>
+                        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-zinc-300">
+                            <li class="flex gap-3"><svg aria-hidden="true" class="text-[#ef233c] w-4 h-4 mt-0.5 shrink-0"><use href="#i-check"/></svg>Apostila completa em PDF, com o resumo de cada módulo</li>
+                            <li class="flex gap-3"><svg aria-hidden="true" class="text-[#ef233c] w-4 h-4 mt-0.5 shrink-0"><use href="#i-check"/></svg>Plano Devocional de 30 Dias</li>
+                            <li class="flex gap-3"><svg aria-hidden="true" class="text-[#ef233c] w-4 h-4 mt-0.5 shrink-0"><use href="#i-check"/></svg>Caderno de Oração, para registrar a jornada sem cobrança</li>
+                            <li class="flex gap-3"><svg aria-hidden="true" class="text-[#ef233c] w-4 h-4 mt-0.5 shrink-0"><use href="#i-check"/></svg>Certificado de Conclusão</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bonus -->
+            <section id="bonus" class="py-32 px-6 border-t border-white/5">
+                <div class="max-w-5xl mx-auto">
+                    <div class="mb-16 text-center max-w-3xl mx-auto">
+                        <p class="text-xs font-bold uppercase tracking-widest text-[#ef233c] mb-6">3 bônus</p>
+                        <h2 class="text-3xl md:text-5xl font-semibold text-white tracking-tight font-manrope">Para os dias em que você sentir que perdeu o fio</h2>
+                    </div>
+                    <div class="grid-3">
+                        <div class="p-8 border border-white/10 bg-black rounded-xl"><p class="mod-num mb-2">BÔNUS 01</p><h3 class="text-xl font-semibold text-white font-manrope mb-2">eBook "21 Princípios para uma Vida Espiritual Forte"</h3><p class="text-sm text-zinc-400 leading-relaxed">Um princípio por página, para reler em 2 minutos quando a semana apertar.</p></div>
+                        <div class="p-8 border border-white/10 bg-black rounded-xl"><p class="mod-num mb-2">BÔNUS 02</p><h3 class="text-xl font-semibold text-white font-manrope mb-2">Guia Prático "Como Ouvir a Voz de Deus"</h3><p class="text-sm text-zinc-400 leading-relaxed">O passo a passo de discernimento do Módulo 2, em formato de consulta rápida.</p></div>
+                        <div class="p-8 border border-white/10 bg-black rounded-xl"><p class="mod-num mb-2">BÔNUS 03</p><h3 class="text-xl font-semibold text-white font-manrope mb-2">Meditações Bíblicas em Áudio</h3><p class="text-sm text-zinc-400 leading-relaxed">Faixas de 5 a 7 minutos para ouvir no carro, na caminhada ou antes de dormir.</p></div>
+                    </div>
+                    <p class="text-center text-sm text-zinc-500 mt-8">E ainda: a Playlist de Louvores para os seus momentos de oração e a comunidade reservada de alunos.</p>
                 </div>
             </section>
 
@@ -410,7 +496,7 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
             <section id="oferta" class="py-32 px-6 bg-black relative border-t border-white/5">
                 <div class="max-w-3xl mx-auto text-center mb-16">
                     <h2 class="text-4xl md:text-5xl font-semibold text-white font-manrope mb-4">Por que tão acessível?</h2>
-                    <p class="text-zinc-400">Porque um protocolo que devolve paz mental não deveria ser luxo de quem assina aplicativos seculares de meditação. Vale mais que um curso. Vale menos que um jantar.</p>
+                    <p class="text-zinc-400">Porque paz para orar não deveria ser luxo de quem pode pagar aplicativo de meditação. R$27 é menos do que um jantar fora, e o acesso fica com você para sempre.</p>
                 </div>
 
                 <div class="max-w-lg mx-auto">
@@ -429,16 +515,42 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                         </div>
 
                         <ul class="space-y-4 mb-8">
-                            <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Método em 6 Módulos</li>
+                            <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Método em 6 módulos</li>
                             <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Apostila em PDF</li>
+                            <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Plano Devocional de 30 Dias</li>
                             <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Caderno de Oração</li>
-                            <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Plano de 30 dias</li>
-                            <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Meditações em áudio</li>
-                            <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Comunidade reservada</li>
+                            <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Certificado de Conclusão</li>
+                            <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Bônus: eBook 21 Princípios</li>
+                            <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Bônus: Guia "Como Ouvir a Voz de Deus"</li>
+                            <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Bônus: Meditações em áudio</li>
+                            <li class="flex items-center gap-3 text-sm text-zinc-300"><svg aria-hidden="true" class="text-[#ef233c]"><use href="#i-check"/></svg> Playlist de Louvores + comunidade reservada</li>
                         </ul>
 
-                        <a href="https://pay.kiwify.com.br/Pb5sVVf" id="offer-cta-btn" class="w-full py-4 px-4 bg-[#ef233c] hover:bg-red-700 text-white rounded-lg text-sm font-bold uppercase tracking-wider transition-all inline-flex items-center justify-center">Quero cancelar o ruído</a>
-                        <p class="text-center text-xs text-zinc-500 mt-4">Teste de Paz por 7 dias.</p>
+                        <a href="https://pay.kiwify.com.br/Pb5sVVf" id="offer-cta-btn" class="w-full py-4 px-4 bg-[#ef233c] hover:bg-red-700 text-white rounded-lg text-sm font-bold uppercase tracking-wider transition-all inline-flex items-center justify-center">Quero o Protocolo C.R.E. por R$27</a>
+                        <p class="text-center text-xs text-zinc-500 mt-4">Teste de Paz de 7 dias. Pagamento seguro pela Kiwify.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Garantia -->
+            <section id="garantia" class="py-32 px-6 border-t border-white/5">
+                <div class="max-w-3xl mx-auto text-center">
+                    <p class="text-xs font-bold uppercase tracking-widest text-[#ef233c] mb-6">Garantia incondicional</p>
+                    <h2 class="text-3xl md:text-5xl font-semibold text-white tracking-tight font-manrope mb-6 leading-snug">Teste de Paz: 7 dias para decidir com calma</h2>
+                    <p class="text-lg text-zinc-400 font-light leading-relaxed">Entre, assista aos primeiros módulos, faça a Oração de Respiração e comece o Plano de 30 Dias. Se em 7 dias você sentir que não é para você, peça o reembolso pela Kiwify e receba 100% do valor, sem precisar explicar o motivo.</p>
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section id="faq" class="py-32 px-6">
+                <div class="max-w-3xl mx-auto">
+                    <h2 class="text-3xl md:text-5xl font-semibold text-white tracking-tight font-manrope mb-12 text-center">Perguntas frequentes</h2>
+                    <div class="faq">
+                        <details><summary>Isso é meditação oriental ou Nova Era?</summary><p>Não. A meditação oriental busca esvaziar a mente. No Protocolo C.R.E., o silêncio serve para você prestar atenção em Deus, como no Salmo 46:10 ("Aquietai-vos e sabei que eu sou Deus") e em 1 Reis 19. Todas as técnicas partem das Escrituras.</p></details>
+                        <details><summary>Quanto tempo por dia eu preciso?</summary><p>Cerca de 10 minutos. O plano foi pensado para quem já tem a rotina cheia de compromissos, inclusive na igreja.</p></details>
+                        <details><summary>Já tentei plano de leitura e corrente de oração e abandonei. Por que agora seria diferente?</summary><p>Esses métodos pedem mais esforço a cada dia. O protocolo tira obrigações da sua rotina, e o Plano de 30 Dias começa com um versículo por manhã. Se mesmo assim não servir para você, o Teste de Paz devolve o seu dinheiro em até 7 dias.</p></details>
+                        <details><summary>Como eu acesso o curso?</summary><p>Logo depois da compra, você recebe o acesso por e-mail. O acesso é vitalício e funciona no celular e no computador.</p></details>
+                        <details><summary>O curso substitui terapia ou tratamento?</summary><p>Não. É um curso de desenvolvimento espiritual. Se você enfrenta ansiedade, depressão ou outra condição de saúde mental, continue com o seu acompanhamento profissional. O curso pode caminhar junto com ele.</p></details>
                     </div>
                 </div>
             </section>
@@ -450,7 +562,7 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                     <p class="text-xl text-zinc-400 mb-12">A primeira coisa que volta, quando você cancela o ruído, é a paz de orar sem culpa.</p>
                     <a href="#oferta" class="shiny-cta inline-flex">
                         <span class="relative z-10 flex items-center gap-2 text-white font-medium">
-                            Começar agora <svg aria-hidden="true" class="transition-transform"><use href="#i-arrow-right"/></svg>
+                            Começar agora por R$27 <svg aria-hidden="true" class="transition-transform"><use href="#i-arrow-right"/></svg>
                         </span>
                     </a>
                 </div>
@@ -465,14 +577,15 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
                         <div class="w-5 h-5 bg-[#ef233c] rounded-sm rotate-45"></div>
                         <span class="text-2xl font-bold font-manrope tracking-tight">Vivendo no Espírito</span>
                     </div>
-                    <p class="text-zinc-500 max-w-xs leading-relaxed">Um protocolo de 6 módulos para cancelar o ruído espiritual e devolver a quietude onde a voz de Deus se torna audível.</p>
+                    <p class="text-zinc-500 max-w-xs leading-relaxed">Um protocolo de 6 módulos para cancelar o ruído espiritual e devolver a quietude onde fica mais fácil discernir a voz de Deus.</p>
                 </div>
 
                 <div>
                     <h4 class="text-xs font-bold text-[#ef233c] uppercase tracking-widest mb-6">Protocolo</h4>
                     <ul class="space-y-4 text-zinc-400 text-sm">
                         <li><a href="#protocolo" class="hover:text-white transition-colors">A verdade que dói</a></li>
-                        <li><a href="#modulos" class="hover:text-white transition-colors">Os 6 módulos</a></li>
+                        <li><a href="#conteudo" class="hover:text-white transition-colors">Os 6 módulos</a></li>
+                        <li><a href="#faq" class="hover:text-white transition-colors">Perguntas frequentes</a></li>
                         <li><a href="#depoimentos" class="hover:text-white transition-colors">Depoimentos</a></li>
                         <li><a href="#oferta" class="hover:text-white transition-colors">A oferta</a></li>
                     </ul>
@@ -491,6 +604,8 @@ src="https://www.facebook.com/tr?id=1071699901860986&ev=PageView&noscript=1"
             <div class="flex justify-center items-center py-10 opacity-20 pointer-events-none">
                 <h1 class="text-[11vw] leading-none font-bold font-manrope tracking-tighter text-stroke select-none whitespace-nowrap">VIVENDO NO ESPÍRITO</h1>
             </div>
+
+            <p class="disclaimer">Este curso tem finalidade de desenvolvimento espiritual, educacional e de bem-estar geral. Não constitui aconselhamento psicológico, psiquiátrico ou tratamento de saúde mental, e não substitui acompanhamento profissional. Resultados variam de pessoa para pessoa.</p>
 
             <div class="max-w-7xl mx-auto px-6 border-t border-zinc-900 pt-8 flex flex-col md:flex-row items-center justify-between text-zinc-600 text-[10px] uppercase tracking-widest">
                 <p>&copy; 2026 Vivendo no Espírito. Todos os direitos reservados.</p>
